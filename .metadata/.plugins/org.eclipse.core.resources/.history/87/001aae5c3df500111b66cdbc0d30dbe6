@@ -1,0 +1,11 @@
+package in.co.rays.constructor;
+
+public class Person {
+
+	public Person() {
+		
+		System.out.println("Person Default Constructor");
+		
+	}
+	
+}

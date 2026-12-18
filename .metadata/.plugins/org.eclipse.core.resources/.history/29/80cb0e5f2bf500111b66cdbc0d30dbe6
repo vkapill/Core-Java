@@ -1,0 +1,11 @@
+package in.co.rays.methodoverriding;
+
+public class Bank {
+
+	public void getInterestRate() {
+		
+		System.out.println(11);
+		
+	}
+	
+}

@@ -1,0 +1,11 @@
+package in.co.rays.constructor;
+
+public class TestVehicle {
+
+	public static void main(String[] args) {
+		
+		Car c = new Car("Hero", "petrol", 2020, true);
+		
+	}
+	
+}

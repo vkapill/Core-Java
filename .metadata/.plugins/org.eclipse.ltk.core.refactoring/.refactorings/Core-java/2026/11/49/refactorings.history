@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;FoundGivenElementfromArray.java&apos; to &apos;GitCore/CoreJava/in.co.rays&apos;&#x0D;&#x0A;- Original project: &apos;Core-java&apos;&#x0D;&#x0A;- Destination element: &apos;GitCore/CoreJava/in.co.rays&apos;&#x0D;&#x0A;- Original element: &apos;in.co.rays.basics.FoundGivenElementfromArray.java&apos;" description="Copy compilation unit" destination="=GitCore/CoreJava&lt;in.co.rays" element1="/src&lt;in.co.rays.basics{FoundGivenElementfromArray.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1796029193348" units="1" version="1.0"/>
+</session>

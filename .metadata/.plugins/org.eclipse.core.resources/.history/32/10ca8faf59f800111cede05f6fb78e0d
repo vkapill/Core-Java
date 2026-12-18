@@ -1,0 +1,23 @@
+package in.co.rays.polymorphism;
+
+public class Circle extends Shape {
+
+	private double radius;
+	private double area;
+	
+	public void setRadius() {
+		
+		this.radius = 20.00;
+		
+	}
+	
+	@Override
+	public double area() {
+		// TODO Auto-generated method stub
+		area = Math.PI * radius * radius;
+		System.out.println(area);
+		return area;
+		
+	}
+	
+}

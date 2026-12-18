@@ -1,0 +1,12 @@
+package in.co.rays.constructor;
+
+public class TestShape {
+
+	public static void main(String[] args) {
+		
+		
+		Shape s1 = new Shape("Red",8);
+		Circle c = new Circle("red", 4, 20);
+		
+	}
+}

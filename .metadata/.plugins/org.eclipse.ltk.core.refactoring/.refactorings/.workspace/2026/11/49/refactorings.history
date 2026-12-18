@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;core-java&apos; to &apos;Core-java&apos;" description="Rename resource &apos;core-java&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/core-java" name="Core-java" stamp="1796021758101" updateReferences="true"/>
+</session>
