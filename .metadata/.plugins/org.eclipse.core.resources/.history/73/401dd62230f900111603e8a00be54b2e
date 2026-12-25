@@ -1,8 +1,0 @@
-package in.co.rays.abstraction;
-
-public class Bank {
-
-	public String getBankName() {
-		return "RBI";
-	}
-}
